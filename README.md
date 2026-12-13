@@ -67,8 +67,6 @@ Steers a vehicle to maintain a fixed position offset relative to a moving leader
 
 Combines separation, alignment, and cohesion so a group of vehicles moves together as a coordinated flock.
 
-## How it works
-
 ## Built with
 
 - C++
